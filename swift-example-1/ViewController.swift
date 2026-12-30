@@ -2,7 +2,7 @@
 //  ViewController.swift
 //  swift-example-1
 //
-//  Created by zhifei qiu on 2025/9/28.
+//  Created by project contributors on 2025/9/28.
 //
 
 import UIKit
